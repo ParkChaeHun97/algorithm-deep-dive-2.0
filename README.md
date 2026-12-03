@@ -97,26 +97,26 @@ javac -encoding UTF-8 -d out $(find src -name '*.java')
 
 | 주제 | 폴더 | 문제 수 | template |
 |---|---|---|---|
-| BFS / DFS | [graph_search](src/graph_search) | 10 | BFS · DFS |
+| BFS / DFS | [graph_search](src/graph_search) | 11 | BFS · DFS |
 | 트리 | [tree](src/tree) | 2 | |
 | 누적합 | [prefix_sum](src/prefix_sum) | 4 | |
 | 정수론 | [number_theory](src/number_theory) | 5 | 유클리드 호제법 |
-| 이분 탐색 / 파라메트릭 서치 | [binary_search](src/binary_search) | 4 | 이분 탐색 |
-| 투 포인터 / 슬라이딩 윈도우 | [two_pointer](src/two_pointer) | 6 | |
-| 자료구조 | [data_structure](src/data_structure) | 7 | |
-| 그리디 | [greedy](src/greedy) | 7 | |
-| 최단 경로 | [shortest_path](src/shortest_path) | 4 | 다익스트라(PQ · 배열) · 0-1 BFS |
+| 이분 탐색 / 파라메트릭 서치 | [binary_search](src/binary_search) | 5 | 이분 탐색 |
+| 투 포인터 / 슬라이딩 윈도우 | [two_pointer](src/two_pointer) | 9 | |
+| 자료구조 | [data_structure](src/data_structure) | 13 | |
+| 그리디 | [greedy](src/greedy) | 8 | |
+| 최단 경로 | [shortest_path](src/shortest_path) | 6 | 다익스트라(PQ · 배열) · 0-1 BFS |
 | 유니온 파인드 / MST | [union_find](src/union_find) | 3 | 유니온 파인드 |
-| 완전탐색 / 백트래킹 | [brute_force_backtracking](src/brute_force_backtracking) | 11 | 백트래킹 |
+| 완전탐색 / 백트래킹 | [brute_force_backtracking](src/brute_force_backtracking) | 14 | 백트래킹 |
 | 비트마스크 | [bitmask](src/bitmask) | 2 | 비트 연산 |
 | 재귀 | [recursion](src/recursion) | 3 | |
-| DP | [dp](src/dp) | 11 | |
-| 구현 / 시뮬레이션 / 문자열 | [implementation](src/implementation) | 15 | |
-| **합계** | | **94** | |
+| DP | [dp](src/dp) | 13 | |
+| 구현 / 시뮬레이션 / 문자열 | [implementation](src/implementation) | 33 | |
+| **합계** | | **131** | |
 
 ## 출처별 색인
 
-### 카카오 기출 (27문제)
+### 카카오 기출 (30문제)
 
 | 연도 | 전형 | 문제 | 주제 |
 |---|---|---|---|
@@ -131,11 +131,13 @@ javac -encoding UTF-8 -d out $(find src -name '*.java')
 | 2019 | 블라인드 | [실패율](src/implementation/problem/KAKAO_BLIND2019_실패율) | 구현 |
 | 2019 | 블라인드 | [오픈채팅방](src/data_structure/problem/KAKAO_BLIND2019_오픈채팅방) | 해시 |
 | 2019 | 블라인드 | [완주하지 못한 선수](src/data_structure/problem/KAKAO_BLIND2019_완주하지_못한_선수) | 해시 |
+| 2019 | 겨울 인턴십 | [징검다리 건너기](src/two_pointer/problem/KAKAO_WINTER2019_징검다리_건너기) | 슬라이딩 윈도우 (모노톤 덱) |
 | 2019 | 겨울 인턴십 | [크레인 인형뽑기 게임](src/data_structure/problem/KAKAO_WINTER2019_크레인_인형뽑기_게임) | 스택 |
 | 2019 | 겨울 인턴십 | [튜플](src/implementation/problem/KAKAO_WINTER2019_튜플) | 구현 |
 | 2020 | 블라인드 | [괄호 회전하기](src/data_structure/problem/KAKAO_BLIND2020_괄호_회전하기) | 스택 |
 | 2020 | 블라인드 | [문자열 압축](src/implementation/problem/KAKAO_BLIND2020_문자열_압축) | 구현 |
 | 2020 | 블라인드 | [키패드 누르기](src/implementation/problem/KAKAO_BLIND2020_키패드_누르기) | 구현 |
+| 2020 | 인턴십 | [경주로 건설](src/shortest_path/problem/KAKAO_INTERN2020_경주로_건설) | 최단 경로 (우선순위 큐) |
 | 2020 | 겨울 인턴십 | [보석 쇼핑](src/two_pointer/problem/KAKAO_WINTER2020_보석_쇼핑) | 투 포인터 |
 | 2021 | 블라인드 | [메뉴 리뉴얼](src/brute_force_backtracking/problem/KAKAO_BLIND2021_메뉴_리뉴얼) | 조합 |
 | 2021 | 블라인드 | [신규 아이디 추천](src/implementation/problem/KAKAO_BLIND2021_신규_아이디_추천) | 구현 |
@@ -144,11 +146,12 @@ javac -encoding UTF-8 -d out $(find src -name '*.java')
 | 2021 | 겨울 인턴십 | [거리두기 확인하기](src/graph_search/problem/KAKAO_WINTER2021_거리두기_확인하기) | BFS |
 | 2022 | 블라인드 | [주차 요금 계산](src/implementation/problem/KAKAO_BLIND2022_주차_요금_계산) | 구현 |
 | 2022 | 인턴십 | [성격 유형 검사하기](src/implementation/problem/KAKAO_INTERN2022_성격_유형_검사하기) | 구현 |
+| 2022 | 블라인드 | [양궁 대회](src/brute_force_backtracking/problem/KAKAO_BLIND2022_양궁_대회) | 백트래킹 |
 | 2023 | 블라인드 | [이모티콘 할인행사](src/brute_force_backtracking/problem/KAKAO_BLIND2023_이모티콘_할인행사) | 중복순열 |
 | 2023 | 블라인드 | [택배 배달과 수거하기](src/greedy/problem/KAKAO_BLIND2023_택배_배달과_수거하기) | 그리디 |
 | 2025 | 하반기 1차 | [바이러스 파이프](src/graph_search/problem/KAKAO_BLIND2025_바이러스_파이프) | BFS + 중복순열 |
 
-### 프로그래머스 (14문제)
+### 프로그래머스 (43문제)
 
 | 문제 | 주제 |
 |---|---|
@@ -166,4 +169,32 @@ javac -encoding UTF-8 -d out $(find src -name '*.java')
 | [정수 삼각형](src/dp/problem/PGS_정수_삼각형) | DP |
 | [최댓값과 최솟값](src/implementation/problem/PGS_최댓값과_최솟값) | 문자열 |
 | [핸드폰 번호 가리기](src/implementation/problem/PGS_핸드폰_번호_가리기) | 문자열 |
-
+| [게임 맵 최단거리](src/graph_search/problem/게임_맵_최단거리) | BFS |
+| [예상 대진표](src/binary_search/problem/PGS_예상_대진표) | 이분 탐색 |
+| [가장 먼 노드](src/shortest_path/problem/PGS_가장_먼_노드) | 다익스트라 |
+| [숫자의 표현](src/two_pointer/problem/PGS_숫자의_표현) | 투 포인터 |
+| [할인 행사](src/two_pointer/problem/PGS_할인_행사) | 슬라이딩 윈도우 |
+| [달리기 경주](src/data_structure/problem/PGS_달리기_경주) | 해시 |
+| [올바른 괄호](src/data_structure/problem/PGS_올바른_괄호) | 스택 |
+| [짝지어 제거하기](src/data_structure/problem/PGS_짝지어_제거하기) | 스택 |
+| [모음 사전](src/brute_force_backtracking/problem/PGS_모음_사전) | 완전탐색 (DFS) |
+| [줄 서는 방법](src/brute_force_backtracking/problem/PGS_줄_서는_방법) | 백트래킹 |
+| [피보나치 수](src/dp/problem/PGS_피보나치_수) | DP |
+| [JadenCase 문자열 만들기](src/implementation/problem/PGS_JadenCase_문자열_만들기) | 문자열 |
+| [과일 장수](src/implementation/problem/PGS_과일_장수) | 정렬 |
+| [과제 진행하기](src/implementation/problem/PGS_과제_진행하기) | 스택 · 시뮬레이션 |
+| [동영상 재생기](src/implementation/problem/PGS_동영상_재생기) | 시뮬레이션 |
+| [뒤에 있는 큰 수 찾기](src/implementation/problem/PGS_뒤에_있는_큰_수_찾기) | 스택 |
+| [모의고사](src/implementation/problem/PGS_모의고사) | 구현 |
+| [바탕화면 정리](src/implementation/problem/PGS_바탕화면_정리) | 구현 |
+| [서울에서 김서방 찾기](src/implementation/problem/PGS_서울에서_김서방_찾기) | 구현 |
+| [영어 끝말잇기](src/implementation/problem/PGS_영어_끝말잇기) | 해시 · 시뮬레이션 |
+| [유연근무제](src/implementation/problem/PGS_유연근무제) | 시뮬레이션 |
+| [이상한 문자 만들기](src/implementation/problem/PGS_이상한_문자_만들기) | 문자열 |
+| [자릿수 더하기](src/implementation/problem/PGS_자릿수_더하기) | 구현 |
+| [자연수 뒤집어 배열로 만들기](src/implementation/problem/PGS_자연수_뒤집어_배열로_만들기) | 구현 |
+| [전화번호 목록](src/implementation/problem/PGS_전화번호_목록) | 정렬 · 문자열 |
+| [정수 내림차순으로 배치하기](src/implementation/problem/PGS_정수_내림차순으로_배치하기) | 정렬 |
+| [추억 점수](src/implementation/problem/PGS_추억_점수) | 해시 |
+| [푸드 파이트 대회](src/implementation/problem/PGS_푸드_파이트_대회) | 문자열 |
+| [행렬의 덧셈](src/implementation/problem/PGS_행렬의_덧셈) | 구현 |
