@@ -1,4 +1,4 @@
-package data_structure.BOJ_2696_중앙값_구하기;
+package data_structure.problem.BOJ_2696_중앙값_구하기;
 
 // pq 두개 사용 최소힙 최대힙
 
